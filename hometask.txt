@@ -1,0 +1,17 @@
+Сравнение master и удалённой ветки demo
+
+В human.txt содержимое одинаковое: на рисунке есть шляпа, ботинки и пуговицы. Отличие найдено в README: в master сказано, что у человека есть пуговицы на куртке, а в demo эта часть предложения удалена. Остальной текст README совпадает.
+
+Удалённый репозиторий после отправки master: 12 коммитов. Сообщения коммитов:
+1. init
+2. heat added
+3. boots
+4. README added
+5. dots
+6. fix readme
+7. Merge remote-tracking branch 'origin/boots' into boots_buttons
+8. Merge remote-tracking branch 'origin/buttons' into boots_buttons
+9. я гуль 1000-7
+10. Merge remote-tracking branch 'origin/hat'
+11. Merge branch 'boots_buttons'
+12. Описание сравнения master и demo
